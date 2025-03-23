@@ -4538,26 +4538,27 @@ pub const Keybinds = struct {
             );
 
             // Viewport scrolling
-            try self.set.put(
-                alloc,
-                .{ .key = .{ .translated = .home }, .mods = .{ .shift = true } },
-                .{ .scroll_to_top = {} },
-            );
-            try self.set.put(
-                alloc,
-                .{ .key = .{ .translated = .end }, .mods = .{ .shift = true } },
-                .{ .scroll_to_bottom = {} },
-            );
-            try self.set.put(
-                alloc,
-                .{ .key = .{ .translated = .page_up }, .mods = .{ .shift = true } },
-                .{ .scroll_page_up = {} },
-            );
-            try self.set.put(
-                alloc,
-                .{ .key = .{ .translated = .page_down }, .mods = .{ .shift = true } },
-                .{ .scroll_page_down = {} },
-            );
+            // TODO ODT: Remove all of this as it conflicts with selection extension
+            // try self.set.put(
+            //     alloc,
+            //     .{ .key = .{ .translated = .home }, .mods = .{ .shift = true } },
+            //     .{ .scroll_to_top = {} },
+            // );
+            // try self.set.put(
+            //     alloc,
+            //     .{ .key = .{ .translated = .end }, .mods = .{ .shift = true } },
+            //     .{ .scroll_to_bottom = {} },
+            // );
+            // try self.set.put(
+            //     alloc,
+            //     .{ .key = .{ .translated = .page_up }, .mods = .{ .shift = true } },
+            //     .{ .scroll_page_up = {} },
+            // );
+            // try self.set.put(
+            //     alloc,
+            //     .{ .key = .{ .translated = .page_down }, .mods = .{ .shift = true } },
+            //     .{ .scroll_page_down = {} },
+            // );
 
             // Semantic prompts
             try self.set.put(
